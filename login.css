@@ -15,8 +15,8 @@ body {
 
 .login-container {
     display: flex;
-    width: 850px;
-    min-height: 480px;
+    width: 1200px;
+    min-height: 550px;
     background: white;
     border-radius: 15px;
     overflow: hidden;
